@@ -1,0 +1,4 @@
+step,description
+Missing Value Imputation (Median),Replacing missing values with group median
+Sum Correction,Correcting cases where the sum of treated + discharged + deceased exceeded total patients
+Mean Binning (Noise Reduction),Smoothing numerical data using mean binning method
